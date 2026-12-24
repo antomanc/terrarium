@@ -1,10 +1,10 @@
 {
   "login": "antomanc",
   "seed": 969058,
-  "total": 2261,
-  "active": 90,
-  "last30": 761,
-  "streak": 41,
+  "total": 2263,
+  "active": 91,
+  "last30": 753,
+  "streak": 1,
   "longest": 41,
   "prs": 175,
   "stars": 98,
@@ -18,8 +18,8 @@
       "color": "#3178c6"
     },
     {
-      "name": "Rust",
-      "color": "#dea584"
+      "name": "Python",
+      "color": "#3572A5"
     }
   ]
 }
