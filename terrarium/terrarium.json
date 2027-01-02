@@ -1,13 +1,13 @@
 {
   "login": "antomanc",
   "seed": 969058,
-  "total": 2352,
-  "active": 98,
-  "last30": 645,
-  "streak": 9,
+  "total": 2359,
+  "active": 99,
+  "last30": 610,
+  "streak": 10,
   "longest": 41,
   "prs": 175,
-  "stars": 103,
+  "stars": 104,
   "languages": [
     {
       "name": "Kotlin",
